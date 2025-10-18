@@ -37,3 +37,15 @@ http://127.0.0.1:8000/
 ## Next Steps
 
 To learn more about FastAPI, see [FastAPI](https://fastapi.tiangolo.com/).
+
+## Extensiones necesarias
+- Extensión Python
+- Extensión Azure Tools
+
+## uv
+
+Instalación de uv mediante winget:
+- winget install --id=astral-sh.uv  -e
+
+Comando para sincronizar entorno (instalar versión de Python y dependencias):
+- uv sync
